@@ -1,0 +1,19 @@
+{
+    "schemaVersion": 1,
+
+    "name": "Race Lab Speedway",
+    "trackType": "Oval",
+
+    "liveRcUrl": "",
+    "streetAddress": "7455 New Rd",
+    "cityState": "Edinboro, PA",
+    "zip": "16412",
+    "phone": "4408123645",
+
+    "direction": "Counter-Clockwise",
+    "surface": "Carpet",
+    "tractionLevel": "Medium-High",
+    "runLine": "70",
+    "trackDimensions": "30x15",
+    "notes": ""
+}
