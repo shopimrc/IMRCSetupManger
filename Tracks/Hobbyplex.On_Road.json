@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Hobbyplex",
+  "trackType": "On-Road",
+  "liveRcUrl": "https://hobbyplexraceway.liverc.com/results/",
+  "streetAddress": "10020 Scott Cut",
+  "cityState": "Omaha, NE",
+  "zip": "68122",
+  "phone": "",
+  "direction": "",
+  "surface": "Crc Black",
+  "tractionLevel": "",
+  "runLine": "",
+  "trackDimensions": "",
+  "notes": ""
+}
