@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Maine RC Raceways/Breakneck Speedway",
+  "trackType": "Oval",
+  "liveRcUrl": "https://mainercraceways.liverc.com",
+  "streetAddress": "61 Washington St",
+  "cityState": "Auburn, ME",
+  "zip": "04210",
+  "phone": "207-330-1010",
+  "direction": "",
+  "surface": "CRC BLACK",
+  "tractionLevel": "High",
+  "runLine": "",
+  "trackDimensions": "",
+  "notes": ""
+}
