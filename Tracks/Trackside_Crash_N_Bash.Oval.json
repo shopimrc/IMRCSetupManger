@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Trackside @ Crash N Bash",
+  "trackType": "Oval",
+  "liveRcUrl": "https://crashnbashhobbies.liverc.com/",
+  "streetAddress": "4601 6th St SW",
+  "cityState": "Cedar Rapids, IA",
+  "zip": "52404",
+  "phone": "3193771567",
+  "direction": "",
+  "surface": "Crc Black",
+  "tractionLevel": "High",
+  "runLine": "140",
+  "trackDimensions": "48x80",
+  "notes": ""
+}
